@@ -1,6 +1,6 @@
 [<img alt="Logo Quuiz App Round!" title="Logo Quuiz App Round" width="72px" src="https://raw.githubusercontent.com/quuizapp/quuizapp.github.io/main/assets/ic_launcher_quuizapp_round.png" />](https://quuizapp.github.io)
 
-## Quuiz App
+# Quuiz App
 
 Aplikasi yang dibuat khusus untuk handphone pintar dengan operasi sistem android, ini sangat membantu belajar anda dimana saja dengan mudah, pintar & semua usia.
 Selain itu Quuiz App merupakan projek solo dev yang dibuat oleh CusMeDroid Indonesia.
@@ -99,5 +99,5 @@ Version 1.0 - 16
 # Perubahan Kebijakan
 > Kami mengklaim perubahan kebijakan pada Aplikasi Quuiz App guna perkembangan kedepan dan memperbaharui kebijakan lama menjadi kebijakan yang terbaru.
 
-## Pengembang
+# Pengembang
 [<img alt="CusMeDroid" title="CusMeDroid" width="72px" src="https://raw.githubusercontent.com/absenonline/absenonline.github.io/main/assets/dev_img.png" />](https://cusmedroid.ink)
