@@ -100,4 +100,4 @@ Version 1.0 - 16
 > Kami mengklaim perubahan kebijakan pada Aplikasi Quuiz App guna perkembangan kedepan dan memperbaharui kebijakan lama menjadi kebijakan yang terbaru.
 
 # Pengembang
-[<img alt="CusMeDroid" title="CusMeDroid" width="72px" src="https://raw.githubusercontent.com/absenonline/absenonline.github.io/main/assets/dev_img.png" />](https://cusmedroid.ink)
+[<img alt="XML" width="72px" src="https://raw.githubusercontent.com/absenonline/absenonline.github.io/main/assets/language/xml.png" />](https://www.w3schools.com/xml/default.asp) [<img alt="JAVA" width="72px" src="https://raw.githubusercontent.com/absenonline/absenonline.github.io/main/assets/language/java.png" />](https://www.java.com/en/)
