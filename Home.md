@@ -98,3 +98,5 @@ Version 1.0 - 16
 
 # Perubahan Kebijakan
 > Kami mengklaim perubahan kebijakan pada Aplikasi Quuiz App guna perkembangan kedepan dan memperbaharui kebijakan lama menjadi kebijakan yang terbaru.
+
+# [Developer](https://github.com/quuizapp/quuizapp.github.io/wiki/Developer)
