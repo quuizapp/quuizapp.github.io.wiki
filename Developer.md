@@ -9,5 +9,5 @@
 ``` html
 <name>Xiefujev</name>
 <marquee>Lanjutan/Penerus Aplikasi</marquee>
-<a href="https://cusmedroid.ink">Profile</a>
+<a href="https://github.com/xiefujev">Profile</a>
 ```
